@@ -1,0 +1,10 @@
+{
+  "name": "leetcode",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Solucoes de desafios do LeetCode em TypeScript, com testes e explicacao",
+  "scripts": {
+    "test": "node --test 0*/*.test.ts"
+  }
+}
